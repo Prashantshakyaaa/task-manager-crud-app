@@ -1,0 +1,17 @@
+# Backend
+backend/instance/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+node_modules/
+build/
+dist/
+
+# General
+.DS_Store
+*.log
